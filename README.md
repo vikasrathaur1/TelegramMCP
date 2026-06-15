@@ -1,4 +1,4 @@
-# FinSaathi Telegram Bot
+#  Telegram Bot
 > Telegram + Claude API + MCP Server integration for Bajaj Finance
 
 ## Architecture
